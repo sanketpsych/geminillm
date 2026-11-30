@@ -1,0 +1,57 @@
+{
+    "is_resume": true,
+    "name": "Karthik Raghavan",
+    "phone": [
+        "+919791022334",
+        "+919443311200"
+    ],
+    "email": [
+        "karthik.raghavan@example.com"
+    ],
+    "skills": [
+        "SolidWorks",
+        "AutoCAD",
+        "ANSYS Mechanical",
+        "Creo",
+        "GD&T",
+        "DFM",
+        "FMEA",
+        "material selection",
+        "5S",
+        "ISO 9001",
+        "IS standards for pumps"
+    ],
+    "work_experience": [
+        {
+            "company": "Kovai Pumps & Motors, Coimbatore",
+            "job_title": "Design Engineer",
+            "start_date": "Jul 2020",
+            "end_date": "Present",
+            "responsibilities": [
+                "Design pump casings and impellers using SolidWorks and ANSYS simulations.",
+                "Redesigned a seal housing, cutting part cost by 18% and field failures by 30%.",
+                "Prepare drawings with GD&T for 40+ components and support vendor development."
+            ]
+        },
+        {
+            "company": "Precision Castings Ltd, Coimbatore",
+            "job_title": "Graduate Engineer Trainee",
+            "start_date": "Aug 2018",
+            "end_date": "Jun 2020",
+            "responsibilities": [
+                "Supported casting process improvement, lowering rejection rate from 7% to 4.5%.",
+                "Created work instructions and inspection plans for 3 product lines."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "B.E., Mechanical Engineering",
+            "institution": "PSG College of Technology, Coimbatore",
+            "graduation_year": 2018,
+            "cgpa": 8.1,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

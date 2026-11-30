@@ -1,0 +1,44 @@
+{
+    "is_resume": true,
+    "name": "Anita Joseph",
+    "phone": [
+        "+919765432100"
+    ],
+    "email": [
+        "anita.joseph@example.com"
+    ],
+    "skills": [],
+    "work_experience": [
+        {
+            "company": "Sunrise Multispeciality Hospital, Kochi",
+            "job_title": "Staff Nurse – ICU",
+            "start_date": "Apr 2020",
+            "end_date": "Present",
+            "responsibilities": [
+                "Provide care for ventilated and post-operative patients in a 20-bed ICU.",
+                "Monitor haemodynamics, administer medications and document per hospital protocol.",
+                "Trained 12 new nurses on ICU equipment and infection control procedures."
+            ]
+        },
+        {
+            "company": "City Care Hospital, Thrissur",
+            "job_title": "Staff Nurse – General Medicine",
+            "start_date": "Aug 2018",
+            "end_date": "Mar 2020",
+            "responsibilities": [
+                "Cared for 15–20 patients per shift, including diabetic and cardiac cases.",
+                "Maintained a 100% compliance rate in medication audits for 18 months."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "B.Sc., Nursing",
+            "institution": "Government College of Nursing, Thrissur",
+            "graduation_year": 2018,
+            "cgpa": null,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

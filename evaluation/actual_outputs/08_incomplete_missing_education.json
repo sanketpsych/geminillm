@@ -1,0 +1,47 @@
+{
+    "is_resume": true,
+    "name": "Arjun Malhotra",
+    "phone": [
+        "+919811199887"
+    ],
+    "email": [
+        "arjun.malhotra@example.com"
+    ],
+    "skills": [
+        "Sales",
+        "Prospecting",
+        "solution selling",
+        "negotiation",
+        "account management",
+        "forecasting",
+        "Salesforce",
+        "Zoho CRM",
+        "LinkedIn Sales Navigator",
+        "MS Excel"
+    ],
+    "work_experience": [
+        {
+            "company": "CloudSure Software",
+            "job_title": "Senior Sales Executive",
+            "start_date": "Jan 2022",
+            "end_date": "Present",
+            "responsibilities": [
+                "Achieved 118% of annual quota in FY24, closing INR 3.4 crore in new business.",
+                "Manage a pipeline of 60+ mid-market accounts across BFSI and retail.",
+                "Ranked #2 of 25 sales reps for two consecutive quarters."
+            ]
+        },
+        {
+            "company": "TechLine Distributors",
+            "job_title": "Sales Executive",
+            "start_date": "Jul 2019",
+            "end_date": "Dec 2021",
+            "responsibilities": [
+                "Sold networking and server products to 80+ SMB customers.",
+                "Grew territory revenue by 35% through cross-selling and renewals."
+            ]
+        }
+    ],
+    "education": [],
+    "experience_level": "experienced"
+}

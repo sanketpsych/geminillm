@@ -1,0 +1,73 @@
+{
+    "is_resume": true,
+    "name": "Sneha Kulkarni",
+    "phone": [
+        "+919820011223"
+    ],
+    "email": [
+        "sneha.kulkarni@example.com"
+    ],
+    "skills": [
+        "Brand strategy",
+        "performance marketing",
+        "SEO",
+        "CRM",
+        "campaign planning",
+        "Google Analytics",
+        "Meta Ads",
+        "HubSpot",
+        "Mailchimp",
+        "Team management",
+        "budgeting",
+        "agency management"
+    ],
+    "work_experience": [
+        {
+            "company": "Lumina Home Pvt Ltd, Mumbai",
+            "job_title": "Marketing Manager",
+            "start_date": "Mar 2020",
+            "end_date": "Present",
+            "responsibilities": [
+                "Grew online revenue from INR 4 crore to INR 11 crore through paid, SEO and email programmes.",
+                "Lead a team of 6 and manage an annual marketing budget of INR 3.2 crore.",
+                "Launched a loyalty programme with 45,000 members within 8 months."
+            ]
+        },
+        {
+            "company": "Zest Beverages, Mumbai",
+            "job_title": "Senior Marketing Executive",
+            "start_date": "Jun 2017",
+            "end_date": "Feb 2020",
+            "responsibilities": [
+                "Planned and executed 20+ ATL and BTL campaigns across 5 cities.",
+                "Reduced cost per lead by 28% by restructuring social media targeting."
+            ]
+        },
+        {
+            "company": "AdCrest Media, Mumbai",
+            "job_title": "Marketing Executive",
+            "start_date": "Jul 2015",
+            "end_date": "May 2017",
+            "responsibilities": [
+                "Coordinated events and brand activations for 10+ FMCG clients."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "MBA, Marketing",
+            "institution": "NMIMS, Mumbai",
+            "graduation_year": 2015,
+            "cgpa": null,
+            "percentage": null
+        },
+        {
+            "degree": "B.Com",
+            "institution": "Mumbai University",
+            "graduation_year": 2013,
+            "cgpa": null,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

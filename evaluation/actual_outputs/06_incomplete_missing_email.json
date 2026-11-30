@@ -1,0 +1,62 @@
+{
+    "is_resume": true,
+    "name": "Rohan Deshpande",
+    "phone": [
+        "+919988776655"
+    ],
+    "email": [],
+    "skills": [
+        "SQL",
+        "Python",
+        "pandas",
+        "NumPy",
+        "Excel",
+        "A/B testing",
+        "Tableau",
+        "Power BI",
+        "Matplotlib",
+        "Regression",
+        "hypothesis testing",
+        "forecasting"
+    ],
+    "work_experience": [
+        {
+            "company": "Orion Retail",
+            "job_title": "Data Analyst",
+            "start_date": "Aug 2022",
+            "end_date": "Present",
+            "responsibilities": [
+                "Built 18 Tableau dashboards tracking sales, inventory and returns for 120 stores.",
+                "Identified a pricing issue in 14 SKUs, recovering approx. INR 85 lakh in annual margin.",
+                "Automated weekly reporting in Python, saving the team 10 hours per week."
+            ]
+        },
+        {
+            "company": "Bluewave Consulting",
+            "job_title": "Junior Analyst",
+            "start_date": "Jul 2021",
+            "end_date": "Jul 2022",
+            "responsibilities": [
+                "Cleaned and modelled client survey data covering 50,000+ respondents.",
+                "Supported 6 client presentations with charts and summary insights."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "M.Sc., Statistics",
+            "institution": "Savitribai Phule Pune University",
+            "graduation_year": 2021,
+            "cgpa": 8.9,
+            "percentage": null
+        },
+        {
+            "degree": "B.Sc., Mathematics",
+            "institution": "Fergusson College, Pune",
+            "graduation_year": 2019,
+            "cgpa": null,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

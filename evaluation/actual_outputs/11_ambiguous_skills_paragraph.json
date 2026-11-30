@@ -1,0 +1,55 @@
+{
+    "is_resume": true,
+    "name": "Meera Shah",
+    "phone": [
+        "+919004554321"
+    ],
+    "email": [
+        "meera.shah@example.com"
+    ],
+    "skills": [
+        "Adobe Illustrator",
+        "Photoshop",
+        "InDesign",
+        "Figma",
+        "After Effects",
+        "Branding",
+        "typography",
+        "packaging",
+        "layout",
+        "print production"
+    ],
+    "work_experience": [
+        {
+            "company": "Pixel & Ink Studio",
+            "job_title": "Senior Graphic Designer",
+            "start_date": "Feb 2022",
+            "end_date": "Present",
+            "responsibilities": [
+                "Created brand identities for 30+ small businesses, from logo to full guidelines.",
+                "Designed packaging for a food brand that won a regional design award in 2024.",
+                "Manage a freelance pool of 4 illustrators and review all final artwork."
+            ]
+        },
+        {
+            "company": "Kite Communications",
+            "job_title": "Graphic Designer",
+            "start_date": "Jun 2020",
+            "end_date": "Jan 2022",
+            "responsibilities": [
+                "Produced social media creatives, brochures and pitch decks for 15 clients.",
+                "Reduced turnaround time by 25% by building reusable templates."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "B.Des., Communication Design",
+            "institution": "National Institute of Design",
+            "graduation_year": 2020,
+            "cgpa": null,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

@@ -1,0 +1,106 @@
+{
+    "is_resume": true,
+    "name": "Divya Menon",
+    "phone": [
+        "+919845012121"
+    ],
+    "email": [
+        "divya.menon@example.com"
+    ],
+    "skills": [
+        "Roadmapping",
+        "discovery",
+        "PRDs",
+        "prioritisation (RICE)",
+        "A/B testing",
+        "Jira",
+        "Amplitude",
+        "Mixpanel",
+        "Figma",
+        "SQL",
+        "Stakeholder management",
+        "cross-functional leadership"
+    ],
+    "work_experience": [
+        {
+            "company": "Flowdesk Software, Bengaluru",
+            "job_title": "Product Manager",
+            "start_date": "Apr 2021",
+            "end_date": "Present",
+            "responsibilities": [
+                "Own the roadmap for an analytics module used by 1,200+ customers.",
+                "Launched self-serve reporting, increasing feature adoption from 22% to 58%.",
+                "Work with 3 engineering squads and design to deliver quarterly OKRs."
+            ]
+        },
+        {
+            "company": "Kiwi Labs, Bengaluru",
+            "job_title": "Associate Product Manager",
+            "start_date": "Jun 2019",
+            "end_date": "Mar 2021",
+            "responsibilities": [
+                "Wrote requirements and acceptance criteria for 15+ releases.",
+                "Analysed funnel data to remove checkout friction, lifting conversion by 9%."
+            ]
+        },
+        {
+            "company": "Infosys, Mysuru",
+            "job_title": "Software Engineer",
+            "start_date": "Jul 2016",
+            "end_date": "May 2019",
+            "responsibilities": [
+                "Developed Java services for a banking client; moved into business analysis in year 3."
+            ]
+        },
+        {
+            "company": "Wipro Technologies, Bengaluru",
+            "job_title": "Business Analyst",
+            "start_date": "Jun 2014",
+            "end_date": "Jun 2016",
+            "responsibilities": [
+                "Gathered requirements from 4 client stakeholders for a retail ERP rollout.",
+                "Authored 60+ user stories and functional specifications.",
+                "Coordinated UAT cycles with 25 business users and tracked 300+ defects to closure.",
+                "Trained 80 store managers on the new inventory module."
+            ]
+        },
+        {
+            "company": "Tata Consultancy Services, Mysuru",
+            "job_title": "Software Engineer Intern",
+            "start_date": "Jan 2014",
+            "end_date": "May 2014",
+            "responsibilities": [
+                "Built a leave management prototype in Java and MySQL.",
+                "Wrote unit tests that raised module coverage from 35% to 72%."
+            ]
+        },
+        {
+            "company": "Independent, Bengaluru",
+            "job_title": "Product Consultant (Part-time)",
+            "start_date": "2019",
+            "end_date": "2021",
+            "responsibilities": [
+                "Advised 5 early-stage startups on MVP scope, pricing and go-to-market.",
+                "Facilitated 12 customer discovery workshops and delivered prioritised backlogs.",
+                "Helped one client secure seed funding with a refined product narrative."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "MBA",
+            "institution": "Indian Institute of Management Bangalore",
+            "graduation_year": 2019,
+            "cgpa": null,
+            "percentage": null
+        },
+        {
+            "degree": "B.E., Information Science",
+            "institution": "RV College of Engineering",
+            "graduation_year": 2016,
+            "cgpa": null,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

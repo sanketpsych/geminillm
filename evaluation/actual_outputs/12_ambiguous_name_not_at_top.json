@@ -1,0 +1,74 @@
+{
+    "is_resume": true,
+    "name": "Farhan Sheikh",
+    "phone": [
+        "+919833044556"
+    ],
+    "email": [
+        "farhan.sheikh@example.com"
+    ],
+    "skills": [
+        "HR",
+        "Talent acquisition",
+        "onboarding",
+        "performance management",
+        "employee relations",
+        "Compliance",
+        "Labour laws",
+        "POSH",
+        "PF/ESI",
+        "Systems",
+        "Workday",
+        "Zoho People",
+        "Naukri RMS"
+    ],
+    "work_experience": [
+        {
+            "company": "Nexora Technologies",
+            "job_title": "HR Manager",
+            "start_date": "Jan 2020",
+            "end_date": "Present",
+            "responsibilities": [
+                "Manage HR for 650 employees, covering hiring, onboarding, performance and policy.",
+                "Reduced attrition from 24% to 16% over two years through stay interviews and career pathing.",
+                "Hired 220+ employees with an average time-to-fill of 28 days."
+            ]
+        },
+        {
+            "company": "Vertex Industries",
+            "job_title": "Senior HR Executive",
+            "start_date": "Jun 2016",
+            "end_date": "Dec 2019",
+            "responsibilities": [
+                "Ran campus hiring across 12 colleges and onboarded 150 trainees.",
+                "Implemented an HRMS that cut manual payroll inputs by 60%."
+            ]
+        },
+        {
+            "company": "TalentBridge Consulting",
+            "job_title": "HR Executive",
+            "start_date": "Jul 2014",
+            "end_date": "May 2016",
+            "responsibilities": [
+                "Handled recruitment for IT clients, closing 80+ positions."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "MBA, Human Resource Management",
+            "institution": "Osmania University",
+            "graduation_year": 2014,
+            "cgpa": null,
+            "percentage": null
+        },
+        {
+            "degree": "B.A., Psychology",
+            "institution": "St. Francis College, Hyderabad",
+            "graduation_year": 2012,
+            "cgpa": null,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

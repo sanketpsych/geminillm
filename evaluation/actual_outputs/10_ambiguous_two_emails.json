@@ -1,0 +1,73 @@
+{
+    "is_resume": true,
+    "name": "Kavya Reddy",
+    "phone": [
+        "+919900088776"
+    ],
+    "email": [
+        "kavya.reddy@example.com",
+        "kavya.writes@example.org"
+    ],
+    "skills": [
+        "Writing",
+        "Long-form",
+        "SEO copy",
+        "newsletters",
+        "interviews",
+        "copyediting",
+        "WordPress",
+        "Google Analytics",
+        "SEMrush",
+        "Grammarly",
+        "Canva"
+    ],
+    "work_experience": [
+        {
+            "company": "Gadget Gully",
+            "job_title": "Senior Content Writer",
+            "start_date": "Mar 2022",
+            "end_date": "Present",
+            "responsibilities": [
+                "Write 20+ articles a month on consumer technology; combined traffic over 2 million views.",
+                "Edit work from 8 freelancers and maintain the editorial style guide.",
+                "Built an SEO content plan that lifted organic traffic by 48% in 12 months."
+            ]
+        },
+        {
+            "company": "StoryNest Media",
+            "job_title": "Content Writer",
+            "start_date": "Jul 2020",
+            "end_date": "Feb 2022",
+            "responsibilities": [
+                "Wrote blogs, newsletters and website copy for 25+ B2B clients.",
+                "Interviewed founders and experts for a weekly feature series."
+            ]
+        },
+        {
+            "company": "The Deccan Post",
+            "job_title": "Editorial Intern",
+            "start_date": "Jan 2020",
+            "end_date": "Jun 2020",
+            "responsibilities": [
+                "Assisted the features desk with research, fact-checking and proofreading."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "M.A., English Literature",
+            "institution": "University of Hyderabad",
+            "graduation_year": 2020,
+            "cgpa": null,
+            "percentage": null
+        },
+        {
+            "degree": "B.A., English",
+            "institution": "Osmania University",
+            "graduation_year": 2018,
+            "cgpa": null,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

@@ -1,0 +1,71 @@
+{
+    "is_resume": true,
+    "name": "Priya Nair",
+    "phone": [],
+    "email": [
+        "priya.nair@example.com"
+    ],
+    "skills": [
+        "Figma",
+        "FigJam",
+        "prototyping",
+        "wireframing",
+        "design systems",
+        "User interviews",
+        "usability testing",
+        "surveys",
+        "affinity mapping",
+        "Workshop facilitation",
+        "presentation",
+        "HTML/CSS basics"
+    ],
+    "work_experience": [
+        {
+            "company": "BrightApps",
+            "job_title": "UX Designer",
+            "start_date": "Jan 2025",
+            "end_date": "Present",
+            "responsibilities": [
+                "Redesigned onboarding flow, improving week-one retention from 31% to 44%.",
+                "Ran 25+ moderated usability sessions and turned findings into prioritised roadmaps.",
+                "Maintain a 60-component Figma design system used by 3 product squads."
+            ]
+        },
+        {
+            "company": "BrightApps",
+            "job_title": "UX Design Intern",
+            "start_date": "Jun 2024",
+            "end_date": "Dec 2024",
+            "responsibilities": [
+                "Conducted 15 user interviews and synthesised insights into personas and journey maps."
+            ]
+        },
+        {
+            "company": "Greenfield School",
+            "job_title": "Science Teacher",
+            "start_date": "Jun 2016",
+            "end_date": "May 2024",
+            "responsibilities": [
+                "Designed curriculum and assessments for 400+ students across grades 8–10.",
+                "Introduced project-based learning, raising average science scores by 12%."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Certificate in UX Design",
+            "institution": "DesignSchool Online",
+            "graduation_year": 2024,
+            "cgpa": null,
+            "percentage": null
+        },
+        {
+            "degree": "B.Sc., Physics",
+            "institution": "University of Madras",
+            "graduation_year": 2015,
+            "cgpa": null,
+            "percentage": null
+        }
+    ],
+    "experience_level": "experienced"
+}

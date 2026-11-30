@@ -1,0 +1,66 @@
+{
+    "is_resume": true,
+    "name": "Ananya Bose",
+    "phone": [
+        "+919830011002"
+    ],
+    "email": [
+        "ananya.bose@example.com"
+    ],
+    "skills": [
+        "Accounting",
+        "Tally Prime",
+        "GST basics",
+        "bookkeeping",
+        "bank reconciliation",
+        "Analysis",
+        "Advanced Excel",
+        "VLOOKUP",
+        "pivot tables",
+        "basic financial statements",
+        "Languages",
+        "English",
+        "Hindi",
+        "Bengali"
+    ],
+    "work_experience": [
+        {
+            "company": "Banerjee & Co., Chartered Accountants, Kolkata",
+            "job_title": "Accounts Intern",
+            "start_date": "Jun 2025",
+            "end_date": "Aug 2025",
+            "responsibilities": [
+                "Assisted with bookkeeping, bank reconciliations and GST return preparation for 12 clients.",
+                "Prepared Excel schedules that reduced monthly data entry time by about 20%.",
+                "Entered and verified 500+ vouchers in Tally with zero errors in review."
+            ]
+        },
+        {
+            "company": "St. Xavier's College, Kolkata",
+            "job_title": "Student Coordinator – Finance Club",
+            "start_date": "2023",
+            "end_date": "2025",
+            "responsibilities": [
+                "Organised a financial literacy workshop attended by 150 students.",
+                "Managed the club's annual budget of INR 60,000."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "B.Com (Hons), Accounting & Finance",
+            "institution": "St. Xavier's College, Kolkata",
+            "graduation_year": 2025,
+            "cgpa": null,
+            "percentage": 81.0
+        },
+        {
+            "degree": "Higher Secondary (Commerce)",
+            "institution": "South Point High School, Kolkata",
+            "graduation_year": 2022,
+            "cgpa": null,
+            "percentage": 92.0
+        }
+    ],
+    "experience_level": "fresher"
+}
