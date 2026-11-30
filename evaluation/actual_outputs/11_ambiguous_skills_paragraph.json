@@ -21,7 +21,7 @@
     ],
     "work_experience": [
         {
-            "company": "Pixel & Ink Studio",
+            "company": "Pixel & Ink Studio, Ahmedabad",
             "job_title": "Senior Graphic Designer",
             "start_date": "Feb 2022",
             "end_date": "Present",
@@ -32,7 +32,7 @@
             ]
         },
         {
-            "company": "Kite Communications",
+            "company": "Kite Communications, Ahmedabad",
             "job_title": "Graphic Designer",
             "start_date": "Jun 2020",
             "end_date": "Jan 2022",
@@ -45,7 +45,7 @@
     "education": [
         {
             "degree": "B.Des., Communication Design",
-            "institution": "National Institute of Design",
+            "institution": "National Institute of Design, Ahmedabad",
             "graduation_year": 2020,
             "cgpa": null,
             "percentage": null

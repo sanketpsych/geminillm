@@ -1,73 +1,53 @@
 {
     "is_resume": true,
-    "name": "Farhan Sheikh",
+    "name": null,
     "phone": [
-        "+919833044556"
+        "+919876543210"
     ],
     "email": [
-        "farhan.sheikh@example.com"
+        "dev.backend2023@example.com"
     ],
     "skills": [
-        "HR",
-        "Talent acquisition",
-        "onboarding",
-        "performance management",
-        "employee relations",
-        "Compliance",
-        "Labour laws",
-        "POSH",
-        "PF/ESI",
-        "Systems",
-        "Workday",
-        "Zoho People",
-        "Naukri RMS"
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "Docker",
+        "REST APIs"
     ],
     "work_experience": [
         {
-            "company": "Nexora Technologies",
-            "job_title": "HR Manager",
-            "start_date": "Jan 2020",
+            "company": "Nimbus Tech Pvt. Ltd., Pune",
+            "job_title": "Software Engineer",
+            "start_date": "June 2021",
             "end_date": "Present",
             "responsibilities": [
-                "Manage HR for 650 employees, covering hiring, onboarding, performance and policy.",
-                "Reduced attrition from 24% to 16% over two years through stay interviews and career pathing.",
-                "Hired 220+ employees with an average time-to-fill of 28 days."
-            ]
-        },
-        {
-            "company": "Vertex Industries",
-            "job_title": "Senior HR Executive",
-            "start_date": "Jun 2016",
-            "end_date": "Dec 2019",
-            "responsibilities": [
-                "Ran campus hiring across 12 colleges and onboarded 150 trainees.",
-                "Implemented an HRMS that cut manual payroll inputs by 60%."
-            ]
-        },
-        {
-            "company": "TalentBridge Consulting",
-            "job_title": "HR Executive",
-            "start_date": "Jul 2014",
-            "end_date": "May 2016",
-            "responsibilities": [
-                "Handled recruitment for IT clients, closing 80+ positions."
+                "Developed and maintained REST APIs serving 50,000 daily requests.",
+                "Reduced report generation time by 40% by optimising PostgreSQL queries.",
+                "Containerised services with Docker and wrote unit tests."
             ]
         }
     ],
     "education": [
         {
-            "degree": "MBA, Human Resource Management",
-            "institution": "Osmania University",
-            "graduation_year": 2014,
-            "cgpa": null,
+            "degree": "B.E. Computer Engineering",
+            "institution": "Pune Institute of Technology",
+            "graduation_year": 2021,
+            "cgpa": 8.2,
             "percentage": null
         },
         {
-            "degree": "B.A., Psychology",
-            "institution": "St. Francis College, Hyderabad",
-            "graduation_year": 2012,
+            "degree": "HSC (12th)",
+            "institution": "Modern Junior College, Pune",
+            "graduation_year": 2017,
             "cgpa": null,
-            "percentage": null
+            "percentage": 78.5
+        },
+        {
+            "degree": "SSC (10th)",
+            "institution": "St. Mary's High School, Pune",
+            "graduation_year": 2015,
+            "cgpa": null,
+            "percentage": 85.0
         }
     ],
     "experience_level": "experienced"
