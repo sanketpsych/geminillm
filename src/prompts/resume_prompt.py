@@ -1,4 +1,4 @@
-#this file loads thr prompt from the jinja template 
+#this file loads the prompt from the jinja template 
 #for example 
 # resume text -> jinja template -> rendered prompt 
 # this helps that no direct prompt is given to the client file 
@@ -14,7 +14,7 @@ class ResumePrompt :
         #loades the jinja templates 
         self.env = Environment(
             loader = FileSystemLoader(template_dir),
-            #disable the html escaping used whrn the plain - text prompts sent to an llm 
+            #disable the html escaping used when the plain - text prompts sent to an llm 
             autoescape = False 
         )
 
