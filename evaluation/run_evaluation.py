@@ -1,10 +1,4 @@
-"""Run every PDF in test_cases/ through the extraction service and save one
-JSON file per resume in actual_outputs/. No CSV, no gold comparison.
-
-If extraction fails (empty PDF, provider error, timeout, invalid output),
-the JSON file for that resume contains the error details instead.
-"""
-
+#this file is used to evaluation of 15 test case
 import json
 import time
 from pathlib import Path
@@ -17,8 +11,10 @@ BASE_DIR = Path(__file__).resolve().parent
 RESUME_DIR = BASE_DIR / "test_cases"
 OUTPUT_DIR = BASE_DIR / "actual_outputs"
 
-MAX_FILES = None      # set to 1 for a quick test, None for all PDFs
-DELAY_SECONDS = 5     # keeps requests under the free-tier RPM limit
+#maximum file to evaluate at a time non default 
+MAX_FILES = None      
+#delay between each file processing
+DELAY_SECONDS = 5     
 
 
 def write_json(path: Path, data: dict):

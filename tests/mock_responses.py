@@ -1,5 +1,6 @@
-"""Fake Gemini responses shared by the tests. No real API calls are made."""
 
+#this file create the mock gemini response format 
+#check the response and mock the output 
 import json
 
 # this is the mock response that we will use instead of calling generate_client() in client.py 
@@ -52,6 +53,4 @@ YEAR_OUT_OF_RANGE_JSON = json.dumps(
 )
 
 # The exception your ResponseValidator raises for invalid output.
-# Replace Exception with that class (for example ResponseValidationError) so the
-# tests fail only for the right reason.
 VALIDATION_ERROR = Exception

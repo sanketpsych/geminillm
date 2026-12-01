@@ -15,7 +15,6 @@ from src.llm_client.client import LLMClient
 from src.llm_client.exception import LLMClientError, LLMTimeoutError
 
 
-# setting up the mock gemini client
 @pytest.fixture
 def setup(monkeypatch):
     """Return (LLMClient, fake_sdk). The real genai.Client is never created."""
@@ -32,7 +31,7 @@ def api_error(cls, code, message):
     return cls(code, {"error": {"message": message, "status": "ERROR"}})
 
 
-#  configuration 
+# ---------- configuration ----------
 def test_missing_api_key_raises(monkeypatch):
     #del the env key from the envirenment 
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
@@ -42,7 +41,7 @@ def test_missing_api_key_raises(monkeypatch):
     with pytest.raises(LLMClientError, match="GEMINI_API_KEY"):
         LLMClient()
 
-
+#this function checks that the gemini model is available to test or raise the error
 def test_missing_model_raises(monkeypatch):
     monkeypatch.setenv("GEMINI_API_KEY", "test-key")
     monkeypatch.delenv("GEMINI_MODEL", raising=False)
@@ -77,6 +76,8 @@ def test_empty_response_raises(setup, text):
     api_error(errors.ClientError, 429, "quota exceeded"),
     api_error(errors.ClientError, 401, "bad api key"),
 ], ids=["500", "503", "429", "401"])
+
+
 def test_provider_error_becomes_llm_client_error(setup, exc):
     client, sdk = setup
     sdk.models.generate_content.side_effect = exc
