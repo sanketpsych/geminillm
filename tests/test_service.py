@@ -19,11 +19,11 @@ RESUME_TEXT = "Priya Sharma\npriya@example.com\nSkills: Python"
 def client():
     return Mock(spec=LLMClient)
 
-
+#this functions check that client get valid json
+#get the resume test and assert check resumeschema
 def test_success(client):
     client.generate.return_value = VALID_JSON
     result = ResumeExtractionService(client).extract(RESUME_TEXT)
-
     assert isinstance(result, ResumeSchema)
     assert result.name == "Priya Sharma"
     client.generate.assert_called_once()
@@ -32,7 +32,6 @@ def test_success(client):
 def test_resume_text_is_sent_to_the_model(client):
     client.generate.return_value = VALID_JSON
     ResumeExtractionService(client).extract(RESUME_TEXT)
-
     prompt = client.generate.call_args.args[0]
     assert "priya@example.com" in prompt
 

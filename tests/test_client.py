@@ -1,6 +1,10 @@
 """LLMClient with the Gemini SDK replaced by a fake: no network, no API key needed."""
 
+
+#namespace help us to create a simple object with attributes 
+#here it is used to simulate the response returned by sdk during testing
 from types import SimpleNamespace
+#magicbokk creates a fake object tp test the application
 from unittest.mock import MagicMock
 
 import httpx
@@ -11,24 +15,30 @@ from src.llm_client.client import LLMClient
 from src.llm_client.exception import LLMClientError, LLMTimeoutError
 
 
+# setting up the mock gemini client
 @pytest.fixture
 def setup(monkeypatch):
     """Return (LLMClient, fake_sdk). The real genai.Client is never created."""
     monkeypatch.setenv("GEMINI_API_KEY", "test-key")
     monkeypatch.setenv("GEMINI_MODEL", "test-model")
+    #here it simulates the behaviour of real gemini sdk
     fake_sdk = MagicMock()
+    #here it call to the mock gemini client instead of calling to the original client
     monkeypatch.setattr("src.llm_client.client.genai.Client", MagicMock(return_value=fake_sdk))
     return LLMClient(), fake_sdk
 
-
+#takes 3 argument cls-> error class , code -> http status code , message-> error message
 def api_error(cls, code, message):
     return cls(code, {"error": {"message": message, "status": "ERROR"}})
 
 
-# ---------- configuration ----------
+#  configuration 
 def test_missing_api_key_raises(monkeypatch):
+    #del the env key from the envirenment 
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    #check the model if api key is missing
     monkeypatch.setenv("GEMINI_MODEL", "test-model")
+    #raise the error is key not present
     with pytest.raises(LLMClientError, match="GEMINI_API_KEY"):
         LLMClient()
 
@@ -40,17 +50,18 @@ def test_missing_model_raises(monkeypatch):
         LLMClient()
 
 
-# ---------- success ----------
+#  success 
 def test_success_returns_text(setup):
     client, sdk = setup
+    #creates an namespace object 
     sdk.models.generate_content.return_value = SimpleNamespace(text='{"name": "Priya"}')
-
+    #calls the generate method in client.py 
     assert client.generate("prompt") == '{"name": "Priya"}'
     sdk.models.generate_content.assert_called_once()
     assert sdk.models.generate_content.call_args.kwargs["model"] == "test-model"
 
 
-# ---------- invalid / empty output ----------
+#  invalid / empty output
 @pytest.mark.parametrize("text", ["", None], ids=["empty_string", "none"])
 def test_empty_response_raises(setup, text):
     client, sdk = setup
@@ -59,7 +70,7 @@ def test_empty_response_raises(setup, text):
         client.generate("prompt")
 
 
-# ---------- provider failure ----------
+# provider failure 
 @pytest.mark.parametrize("exc", [
     api_error(errors.ServerError, 500, "internal error"),
     api_error(errors.ServerError, 503, "model overloaded"),
@@ -81,7 +92,7 @@ def test_unexpected_error_becomes_llm_client_error(setup):
         client.generate("prompt")
 
 
-# ---------- timeout ----------
+#  timeout
 def test_builtin_timeout_becomes_llm_timeout_error(setup):
     client, sdk = setup
     sdk.models.generate_content.side_effect = TimeoutError()
@@ -97,7 +108,7 @@ def test_httpx_timeout_becomes_llm_timeout_error(setup):
         client.generate("prompt")
 
 
-# ---------- cleanup ----------
+#  cleanup 
 def test_close_closes_sdk_client(setup):
     client, sdk = setup
     client.close()

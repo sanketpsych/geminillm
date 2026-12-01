@@ -2,7 +2,7 @@
 
 import json
 
-# What a correct Gemini reply looks like.
+# this is the mock response that we will use instead of calling generate_client() in client.py 
 VALID_DICT = {
     "is_resume": True,
     "name": "Priya Sharma",
@@ -29,6 +29,7 @@ VALID_DICT = {
     ],
     "experience_level": "experienced",
 }
+#convert dict to json 
 VALID_JSON = json.dumps(VALID_DICT)
 
 # Valid, but Gemini says the input is not a resume.
@@ -37,9 +38,11 @@ NOT_A_RESUME_JSON = json.dumps({"is_resume": False})
 # Valid, but almost everything is missing: defaults must apply.
 MINIMAL_JSON = json.dumps({"is_resume": True})
 
-# ---- invalid outputs ----
+#  invalid outputs
 NOT_JSON = "Sure! Here is the resume data you asked for."
+#handles incomplete and broken json
 TRUNCATED_JSON = '{"name": "Priya Sharma", "skills": ["Python"'
+
 INVALID_ENUM_JSON = json.dumps({**VALID_DICT, "experience_level": "wizard"})
 EXTRA_FIELD_JSON = json.dumps({**VALID_DICT, "admin": True})
 BAD_PHONE_JSON = json.dumps({**VALID_DICT, "phone": ["12ab"]})
